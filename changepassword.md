@@ -26,6 +26,6 @@ You will be asked to provide your current password. Next you will be asked to ty
 
 Now write
 
-`exit``
+`exit`
 
 and hit return, and you are done. Please remember to update your password in your mail client. 
