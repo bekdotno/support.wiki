@@ -1,4 +1,4 @@
 Welcome to the support wiki!
 
-* [[Changing password|changepassword]]
+* [[Changing password|Change Password]]
 * [[File Sharing|filesharing]]
