@@ -2,16 +2,11 @@
 
 ## Step 1: Log in using terminal
 
-### Mac
-Open the Terminal application. You will find this in /Applications/Utilities, (/Programmer/Verktøy if you use Norwegian).
+**Mac:** Open the Terminal application. You will find this in /Applications/Utilities, (/Programmer/Verktøy if you use Norwegian).
 
-### Linux
-Linux users use the terminal.
+**Linux:** Linux users use the terminal.
 
-### Windows
-Windows-users must first download a ssh client, for instance this one:
-http://www.colorado.edu/its/security/SSHSecureShellClient.exe
-
+**Windows:** Windows-users must first download a ssh client, for instance [this one](http://www.colorado.edu/its/security/SSHSecureShellClient.exe).
 
 ## Step 2: Change the password
 
