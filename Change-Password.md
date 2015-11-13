@@ -29,3 +29,6 @@ Now write
 `exit`
 
 and hit return, and you are done. Please remember to update your password in your mail client. 
+
+
+<iframe src="https://player.vimeo.com/video/139142768?title=0&byline=0&portrait=0" width="425" height="239" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
